@@ -216,6 +216,7 @@ nav{position:fixed;inset:0 0 auto;z-index:100;background:rgba(11,20,33,.94);back
 
 /* client cards */
 .client-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.client-grid.single{grid-template-columns:minmax(0,780px)}
 .client{border:1px solid var(--line);border-radius:18px;padding:32px;background:#fff;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s}
 .client:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(212,168,63,.7)}
 .client .niche{font-size:11px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--gold-deep)}
@@ -527,7 +528,7 @@ dialog.lightbox::backdrop{background:rgba(5,9,16,.92)}
         <div class="fact"><dt>Role</dt><dd>SEO Specialist</dd></div>
         <div class="fact"><dt>In SEO since</dt><dd><span class="gold">2022</span><small>Independent client work since 2025</small></dd></div>
         <div class="fact"><dt>Based in</dt><dd>Multan, Punjab, Pakistan<small>Working remotely with international clients</small></dd></div>
-        <div class="fact"><dt>Markets</dt><dd>USA · UK · Canada · Philippines</dd></div>
+        <div class="fact"><dt>Markets</dt><dd>USA · Canada · Philippines</dd></div>
         <div class="fact"><dt>Education</dt><dd>Matric completed<small>Professional SEO training at iSkills</small></dd></div>
         <div class="fact"><dt>Website</dt><dd><a href="https://shahanalisurah.github.io/" target="_blank" rel="noopener" style="color:var(--gold-soft)">shahanalisurah.github.io</a></dd></div>
       </dl>
@@ -832,7 +833,7 @@ dialog.lightbox::backdrop{background:rgba(5,9,16,.92)}
         <h3>Plumbers in Kenosha</h3>
         <a class="curl" href="https://plumbersinkenosha.online/" target="_blank" rel="noopener">plumbersinkenosha.online
           <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
-        <p>A plumbing website for Kenosha, Wisconsin, designed around emergency intent — the visitor usually has a leak, not a research project. The same client also appears in the off-page samples below, where the completed backlink sheet for this site is shown in full.</p>
+        <p>A plumbing website for Kenosha, Wisconsin, designed around emergency intent — the visitor usually has a leak, not a research project. The same client also appears in the off-page sample below, where the completed backlink sheet for this site is shown in full.</p>
         <div class="tags"><span class="tag">Website design</span><span class="tag">Local SEO niche</span><span class="tag">Kenosha, WI</span></div>
       </article>
 
@@ -849,7 +850,7 @@ dialog.lightbox::backdrop{background:rgba(5,9,16,.92)}
 
     <div class="sub-head reveal" id="offpage"><h4>Off-page SEO &amp; backlink samples</h4></div>
     <p class="sub-note reveal">Link building is easy to promise and hard to show, so the Kenosha sample below includes the actual completed work sheet — every placement with its anchor text, domain rating, and live URL.</p>
-    <div class="client-grid">
+    <div class="client-grid single">
 
       <article class="client reveal">
         <span class="niche">Local plumbing · Link building</span>
@@ -867,15 +868,6 @@ dialog.lightbox::backdrop{background:rgba(5,9,16,.92)}
         <div class="tags"><span class="tag">Off-page SEO</span><span class="tag">Anchor strategy</span><span class="tag">Reporting sheet</span></div>
       </article>
 
-      <article class="client reveal">
-        <span class="niche">Health niche · United Kingdom</span>
-        <h3>Buy Sleeping Pills UK</h3>
-        <a class="curl" href="https://www.buysleepingpillsuk.online/" target="_blank" rel="noopener">buysleepingpillsuk.online
-          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
-        <p>An off-page SEO sample in a competitive UK health niche, where relevance and link quality matter more than volume — health searches are exactly where Google is least forgiving of a sloppy backlink profile.</p>
-        <p>No report screenshot is available for this project yet, so this card shows the site and the type of work only. I&rsquo;d rather leave the numbers out than invent a Domain Rating or a backlink count.</p>
-        <div class="tags"><span class="tag">Off-page SEO</span><span class="tag">UK market</span><span class="tag">Health niche</span></div>
-      </article>
     </div>
 
     <div class="local-panel reveal">
@@ -925,8 +917,8 @@ dialog.lightbox::backdrop{background:rgba(5,9,16,.92)}
   <div class="wrap intl-grid">
     <div class="intl-copy reveal">
       <span class="kicker">International SEO</span>
-      <h2 class="sec" id="intl-h">One desk in Multan, <span class="serif">four search markets</span></h2>
-      <p>I work remotely from Pakistan, and I won&rsquo;t pretend to have offices abroad. Two markets on this page come with full Search Console evidence from my own websites — the Philippines and the United States. The United Kingdom work is a client link-building sample, and Canada is keyword research and market targeting experience. Each card below says exactly which is which, because not every market has an independently documented case study.</p>
+      <h2 class="sec" id="intl-h">One desk in Multan, <span class="serif">three search markets</span></h2>
+      <p>I work remotely from Pakistan, and I won&rsquo;t pretend to have offices abroad. Two markets on this page come with full Search Console evidence from my own websites — the Philippines and the United States. Canada is keyword research and market targeting experience. Each card below says exactly which is which, because not every market has an independently documented case study.</p>
       <p>Markets differ in ways that matter: the words people search with, how competitive the first page is, and what a page needs to contain to satisfy the intent. My research starts from the target country&rsquo;s SERP, not from a generic keyword list.</p>
       <ul>
         <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span>Country-specific keyword and SERP research</li>
@@ -945,11 +937,6 @@ dialog.lightbox::backdrop{background:rgba(5,9,16,.92)}
         <span class="code">US</span>
         <div><h3>United States</h3><p>My own <a class="m-link" href="https://modpizzamenu.com/" target="_blank" rel="noopener">MOD Pizza Menu USA</a> project with Search Console evidence above, plus client menu and local plumbing work in the US.</p></div>
         <div class="m-stat"><b>6,120</b><span>US clicks, modpizzamenu.com — last 3 months</span></div>
-      </div>
-      <div class="market">
-        <span class="code">UK</span>
-        <div><h3>United Kingdom</h3><p>Client off-page SEO and link building for <a class="m-link" href="https://www.buysleepingpillsuk.online/" target="_blank" rel="noopener">buysleepingpillsuk.online</a> in a competitive UK health niche. Shown as a work sample above, with no metrics claimed for it.</p></div>
-        <div class="m-stat"><b>Client</b><span>Link building sample — no metrics claimed</span></div>
       </div>
       <div class="market">
         <span class="code">CA</span>
